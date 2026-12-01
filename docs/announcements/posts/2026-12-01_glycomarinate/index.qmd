@@ -1,0 +1,29 @@
+---
+title: "GlycoMarinate"
+description: |
+  The preprint for the automated protein glycosylation tool for Martini 3 was recently released.
+sidebar: false
+toc: false
+author: "Marieke Westendorp"
+date: "12/01/2026"
+image: "ha.png"
+---
+
+_GlycoMarinate_ provides a general framework for coarse-grained modelling of
+N-glycoproteins within the Martini 3 force field. It is provided as a Python
+package that can be used to generate the initial structure and topology of
+glycoproteins.
+
+<center>
+![A demonstration of _GlycoMarinate_ on the SARS-CoV-2 spike protein.](glycomarinate.png)
+</center>
+
+> Hidayat, A. A., Descamps, A., Murzyn, K., Fábián, B., & Sikora, M. (2026).
+> Automating Glycosylation of Protein Models in the Martini 3 Force Field with
+> GlycoMarinate. _bioRxiv_. 2026.
+> <https://doi.org/10.64898/2026.11.20.768051>
+
+- Read the paper at 
+  [Hidayat et al. _bioRxiv_ (2026)](https://doi.org/10.64898/2026.11.20.768051).
+- _GlycoMarinate_ is available at <https://gitlab.mpcdf.mpg.de/alhidaya/glycomarinate>
+  and can be installed through `pip`.
