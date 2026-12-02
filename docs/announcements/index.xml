@@ -14,8 +14,42 @@
 <title>Martini Force Field Initiative</title>
 <link>https://cgmartini.nl/docs/announcements/</link>
 </image>
-<generator>quarto-1.10.18</generator>
-<lastBuildDate>Fri, 21 Aug 2026 00:00:00 GMT</lastBuildDate>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>GlycoMarinate</title>
+  <dc:creator>Marieke Westendorp</dc:creator>
+  <link>https://cgmartini.nl/docs/announcements/posts/2026-12-01_glycomarinate/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p><em>GlycoMarinate</em> provides a general framework for coarse-grained modelling of N-glycoproteins within the Martini 3 force field. It is provided as a Python package that can be used to generate the initial structure and topology of glycoproteins.</p>
+<center>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://cgmartini.nl/docs/announcements/posts/2026-12-01_glycomarinate/glycomarinate.png" class="img-fluid figure-img"></p>
+<figcaption>A demonstration of <em>GlycoMarinate</em> on the SARS-CoV-2 spike protein.</figcaption>
+</figure>
+</div>
+</center>
+<blockquote class="blockquote">
+<p>Hidayat, A. A., Descamps, A., Murzyn, K., Fábián, B., &amp; Sikora, M. (2026). Automating Glycosylation of Protein Models in the Martini 3 Force Field with GlycoMarinate. <em>bioRxiv</em>. 2026. <a href="https://doi.org/10.64898/2026.11.20.768051" class="uri">https://doi.org/10.64898/2026.11.20.768051</a></p>
+</blockquote>
+<ul>
+<li>Read the paper at <a href="https://doi.org/10.64898/2026.11.20.768051">Hidayat et al.&nbsp;<em>bioRxiv</em> (2026)</a>.</li>
+<li><em>GlycoMarinate</em> is available at <a href="https://gitlab.mpcdf.mpg.de/alhidaya/glycomarinate" class="uri">https://gitlab.mpcdf.mpg.de/alhidaya/glycomarinate</a> and can be installed through <code>pip</code>.</li>
+</ul>
+
+
+
+ ]]></description>
+  <guid>https://cgmartini.nl/docs/announcements/posts/2026-12-01_glycomarinate/</guid>
+  <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://cgmartini.nl/docs/announcements/posts/2026-12-01_glycomarinate/ha.png" medium="image" type="image/png" height="124" width="144"/>
+</item>
 <item>
   <title>Fast-Forward</title>
   <dc:creator>Marieke Westendorp</dc:creator>
@@ -399,7 +433,7 @@ The text below is just an example. Please replace it with the actual description
  ]]></description>
   <guid>https://cgmartini.nl/docs/announcements/posts/2023-04-07-sars-cov2-env/</guid>
   <pubDate>Tue, 21 May 2024 00:00:00 GMT</pubDate>
-  <media:content url="https://cgmartini.nl/docs/announcements/posts/2023-04-07-sars-cov2-env/image.jpeg" medium="image" type="image/jpeg"/>
+  <media:content url="https://cgmartini.nl/docs/announcements/posts/2023-04-07-sars-cov2-env/image.jpeg" medium="image" type="image/jpeg" height="187" width="144"/>
 </item>
 <item>
   <title>Ubiquitination driving ER protein complexation</title>
@@ -441,24 +475,6 @@ The text below is just an example. Please replace it with the actual description
 
  ]]></description>
   <guid>https://cgmartini.nl/docs/announcements/posts/2023-06-17-reactive-martini/</guid>
-  <pubDate>Tue, 21 May 2024 00:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Martini 3 LPS</title>
-  <dc:creator>Daniel Ramirez</dc:creator>
-  <link>https://cgmartini.nl/docs/announcements/posts/2023-09-15-martini3-LPS/</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<p>See the paper from Vaiwala and Ayappa, <a href="https://doi.org/10.1021/acs.jctc.3c00471">https://doi.org/10.1021/acs.jctc.3c00471</a>. Parameters can be found in the SI of their paper.</p>
-
-
-
- ]]></description>
-  <guid>https://cgmartini.nl/docs/announcements/posts/2023-09-15-martini3-LPS/</guid>
   <pubDate>Tue, 21 May 2024 00:00:00 GMT</pubDate>
 </item>
 </channel>
