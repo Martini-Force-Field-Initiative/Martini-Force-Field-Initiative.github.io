@@ -1,0 +1,37 @@
+
+---
+title: "A New High-Resolution Protein Model for Martini 3: Open-Beta Release"
+description: "A new generation of Martini protein simulations with improved structural resolution and the ability to capture changes in secondary structure."
+author: "Paulo C. T. Souza"
+date: "2026-12-08"
+image: "Protein_model.webp"
+sidebar: false
+toc: false
+---
+
+After four years of development, with major contributions from Luís Borges Araújo and a collective effort involving several research groups, we are excited to announce the **open-beta release of our new high-resolution Martini 3 protein model!**
+
+- **Preprint:** [Towards Atomistic Fidelity in Martini 3: A High-Resolution Protein Model](https://www.biorxiv.org/content/10.64898/2026.11.24.766588v1)
+- **Open-beta release:** [GitHub repository](https://github.com/Martini-Force-Field-Initiative/HighResolutionM3ProteinModel)
+
+One of the holy grails of molecular modeling is to understand protein structures and dynamics and how they respond to their molecular environment. While AI-based structure prediction is revolutionizing the field, capturing environment-dependent conformational changes and non-equilibrium processes remains a major challenge.
+
+Our new model preserves the traditional single Lennard-Jones interaction center per backbone residue and the computational efficiency of Martini, while introducing several important improvements:
+
+- An explicit backbone dipole and φ/ψ dihedral potentials.
+- Refined backbone and side-chain interactions.
+- Improved side-chain geometry and rotameric preferences.
+- Improved modeling of intrinsically disordered proteins via CMAP.
+- Support for D-amino acids (with some remaining issues at the termini) and additional terminal modifications.
+
+The model supports conventional Martini timesteps of 20 fs, although a timestep of 10 fs is recommended during the open-beta phase to minimize potential numerical stability issues.
+
+Secondary- and tertiary-structure biases can still be employed, as in conventional Martini. However, the new default backbone potentials open up an exciting new dimension in Martini protein simulations: **changes in secondary structure**, as illustrated below!
+
+![The new high-resolution Martini 3 backbone representation (top) and free-energy landscape of helix–coil transitions (bottom).](Protein_model.webp){width=100%}
+
+Rather than submitting the manuscript to a journal at this stage, we decided to share the model as an open beta while its development and validation continue. We want everyone to have the opportunity to explore its capabilities, test its limits, report issues, and contribute feedback.
+
+A huge thank you to all the research groups and collaborators who contributed their expertise, time, and enthusiasm. This has truly been a collective effort!
+
+**We look forward to seeing what the Martini community will do with this new model!**
