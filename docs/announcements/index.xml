@@ -15,7 +15,50 @@
 <link>https://cgmartini.nl/docs/announcements/</link>
 </image>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>A New High-Resolution Protein Model for Martini 3: Open-Beta Release</title>
+  <dc:creator>Paulo C. T. Souza</dc:creator>
+  <link>https://cgmartini.nl/docs/announcements/posts/2026-12-08-high-resolution-protein/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>After four years of development, with major contributions from Luís Borges Araújo and a collective effort involving several research groups, we are excited to announce the <strong>open-beta release of our new high-resolution Martini 3 protein model!</strong></p>
+<ul>
+<li><strong>Preprint:</strong> <a href="https://www.biorxiv.org/content/10.64898/2026.11.24.766588v1">Towards Atomistic Fidelity in Martini 3: A High-Resolution Protein Model</a></li>
+<li><strong>Open-beta release:</strong> <a href="https://github.com/Martini-Force-Field-Initiative/HighResolutionM3ProteinModel">GitHub repository</a></li>
+</ul>
+<p>One of the holy grails of molecular modeling is to understand protein structures and dynamics and how they respond to their molecular environment. While AI-based structure prediction is revolutionizing the field, capturing environment-dependent conformational changes and non-equilibrium processes remains a major challenge.</p>
+<p>Our new model preserves the traditional single Lennard-Jones interaction center per backbone residue and the computational efficiency of Martini, while introducing several important improvements:</p>
+<ul>
+<li>An explicit backbone dipole and φ/ψ dihedral potentials.</li>
+<li>Refined backbone and side-chain interactions.</li>
+<li>Improved side-chain geometry and rotameric preferences.</li>
+<li>Improved modeling of intrinsically disordered proteins via CMAP.</li>
+<li>Support for D-amino acids (with some remaining issues at the termini) and additional terminal modifications.</li>
+</ul>
+<p>The model supports conventional Martini timesteps of 20 fs, although a timestep of 10 fs is recommended during the open-beta phase to minimize potential numerical stability issues.</p>
+<p>Secondary- and tertiary-structure biases can still be employed, as in conventional Martini. However, the new default backbone potentials open up an exciting new dimension in Martini protein simulations: <strong>changes in secondary structure</strong>, as illustrated below!</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://cgmartini.nl/docs/announcements/posts/2026-12-08-high-resolution-protein/Protein_model.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>The new high-resolution Martini 3 backbone representation (top) and free-energy landscape of helix–coil transitions (bottom).</figcaption>
+</figure>
+</div>
+<p>Rather than submitting the manuscript to a journal at this stage, we decided to share the model as an open beta while its development and validation continue. We want everyone to have the opportunity to explore its capabilities, test its limits, report issues, and contribute feedback.</p>
+<p>A huge thank you to all the research groups and collaborators who contributed their expertise, time, and enthusiasm. This has truly been a collective effort!</p>
+<p><strong>We look forward to seeing what the Martini community will do with this new model!</strong></p>
+
+
+
+ ]]></description>
+  <guid>https://cgmartini.nl/docs/announcements/posts/2026-12-08-high-resolution-protein/</guid>
+  <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://cgmartini.nl/docs/announcements/posts/2026-12-08-high-resolution-protein/Protein_model.png" medium="image" type="image/png" height="99" width="144"/>
+</item>
 <item>
   <title>GlycoMarinate</title>
   <dc:creator>Marieke Westendorp</dc:creator>
@@ -457,25 +500,6 @@ The text below is just an example. Please replace it with the actual description
   <guid>https://cgmartini.nl/docs/announcements/posts/2023-06-06-ubiquitination/</guid>
   <pubDate>Tue, 21 May 2024 00:00:00 GMT</pubDate>
   <media:content url="https://cgmartini.nl/docs/announcements/posts/2023-06-06-ubiquitination/image.png" medium="image" type="image/png" height="99" width="144"/>
-</item>
-<item>
-  <title>Reactive Martini</title>
-  <dc:creator>Daniel Ramirez</dc:creator>
-  <link>https://cgmartini.nl/docs/announcements/posts/2023-06-17-reactive-martini/</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<p>See the paper by Selim Sami, explaining a pragmatic way to capture chemical reactivity in Martini with the clever use of virtual sites: <a href="https://doi.org/10.1021/acs.jctc.2c01186">https://doi.org/10.1021/acs.jctc.2c01186</a>.</p>
-<p>All the required input files together with tutorials on its use are provided as SI.</p>
-
-
-
- ]]></description>
-  <guid>https://cgmartini.nl/docs/announcements/posts/2023-06-17-reactive-martini/</guid>
-  <pubDate>Tue, 21 May 2024 00:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>
